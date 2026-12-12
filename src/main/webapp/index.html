@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="card">
+        <div class="tag">YOUR VOICE MATTERS</div>
+        <h1>Share Your Feedback</h1>
+        <p class="intro">Help us improve by sharing your experience.</p>
+        <form action="submit-feedback" method="post">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" placeholder="Enter your name" maxlength="60" required>
+
+            <label for="rating">How would you rate your experience?</label>
+            <select id="rating" name="rating" required>
+                <option value="">Select a rating</option>
+                <option value="5">5 - Excellent</option>
+                <option value="4">4 - Very Good</option>
+                <option value="3">3 - Good</option>
+                <option value="2">2 - Fair</option>
+                <option value="1">1 - Needs Improvement</option>
+            </select>
+
+            <label for="comments">Your comments</label>
+            <textarea id="comments" name="comments" rows="5" maxlength="1000"
+                      placeholder="Write your feedback here..."></textarea>
+
+            <button type="submit">Submit Feedback</button>
+        </form>
+        <p class="note">Thank you for helping us get better!</p>
+    </main>
+</body>
+</html>
